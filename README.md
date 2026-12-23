@@ -4,7 +4,7 @@
 - 🌱 I made this GitHubt account in Intro to Web class with Lighthouse Labs as a student _(2022 era)_
 - 
 - 💀 I’m looking to: **collaborate** on my **FPS Squad Shooter** _(4th quarter 2026 era)_
-- 🧟 My **Game** is a zombie wave shooter against classic horror-inspired enemies with PS1-style blocky graphics. The **.exe is 98.6mb** to give you an idea of the games size and scope.
+- 🧟 My **Game** is a zombie wave shooter against classic horror-inspired enemies with PS1-style blocky graphics. The **.exe is 98.6mb** to give you an idea of the games size and scope. There's 1 additional 24.5 mb file but that is all.
 - 
 - 📫 _How to reach me_: please send me a **DM** on **x**/**twitter**.
 
