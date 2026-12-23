@@ -8,7 +8,7 @@
 - 🔫 _Plans for future updates:_ going to add **scifi laser weaponry** at some point, on key '8', as well **Pulse Rifle scifi-trope equivalent** as another machine gun on '3', I already have alt-fire modes coded in, so a **Pulse Rifle with grenade launcher** alt fire, will be perfect.
 - 🎃 Enemies still to add: **Antler Stalker, Root Hag, Many-Armed Crawler, Lantern Widow, Burlap Hunter**, and **Crow Swarm Shade**.
 - 
-- 📫_ How to reach me_: please send me a **DM** on **x**/**twitter**.
+- 📫 _How to reach me_: please send me a **DM** on **x**/**twitter**.
 
 
 
