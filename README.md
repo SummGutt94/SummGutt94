@@ -1,8 +1,16 @@
 - 👋 Hi, I’m @SummGutt94
 - 👀 I’m interested in Arduino IDE coding, HTML coding, heavy metal, physical media collecting, hiking, outdoors
-- 🌱 I made this GitHubt account in Intro to Web class with Lighthouse Labs as a student 
-- 💞️ I’m looking to collaborate on my FPS Squad Shooter
-- 📫 How to reach me, does this site have DMs?
+
+
+- 🌱 I made this GitHubt account in Intro to Web class with Lighthouse Labs as a student _(2022 era)_
+
+
+- 💀 I’m looking to: **collaborate** on my **FPS Squad Shooter** _(4th quarter 2026 era)_
+- 🧟 My **Game** is a zombie wave shooter against classic horror-inspired enemies with PS1-style blocky graphics. The **.exe is 98.6mb** to give you an idea of the games size and scope.
+- 🔫 _Plans for future updates:_ going to add **scifi laser weaponry** at some point, on key '8', as well **Pulse Rifle scifi-trope equivalent** as another machine gun on '3', I already have alt-fire modes coded in, so a **Pulse Rifle with grenade launcher** alt fire, will be perfect.
+- 🎃 Enemies still to add: **Antler Stalker, Root Hag, Many-Armed Crawler, Lantern Widow, Burlap Hunter**, and **Crow Swarm Shade**.
+- 
+- 📫_ How to reach me:_ please send me a **DM** on **x**/**twitter**.
 
 
 
